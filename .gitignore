@@ -12,3 +12,17 @@ educreate/js/ai-engine.js
 .cache/
 .npm/
 .config/
+
+# Secrets and keys (added after scan)
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.key
+id_ed25519
+id_ed25519_*
+id_rsa
+id_rsa_*
+.bash_history
+.docker/config.json
